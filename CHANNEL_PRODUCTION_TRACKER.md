@@ -97,6 +97,7 @@ Master Rules & Operating System: [CHANNEL_MASTER_OPERATING_SYSTEM.md](file:///C:
 | 34 | How to Setup C and C++ in VS Code on Windows 11 | Complete Step-by-Step Guide | 16:9 Long (3m 05s) + 9:16 Short (47.0s) | PrabhatNeural (English) | ✅ Uploaded |
 | 35 | Fix 'gcc' is not recognized as an internal or external command in Windows 11 | Error Fix / Developer Setup | 16:9 Long (56.5s) + 9:16 Short (47.0s) | PrabhatNeural (English) | ✅ Uploaded |
 | 36 | How to Download and Install MySQL on Windows 11 (2027) | Complete Step-by-Step Guide | 16:9 Long (1m 36s) + 9:16 Short (47.0s) | PrabhatNeural (English) | ✅ Uploaded |
+| 37 | Fix 'mysql' is not recognized as an internal or external command in Windows 11 (2027) | Error Fix / Developer Setup | 16:9 Long (1m 01s) + 9:16 Short (47.0s) | PrabhatNeural (English) | ✅ Ready to Upload |
 
 ---
 
