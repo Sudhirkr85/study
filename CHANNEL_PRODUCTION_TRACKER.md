@@ -98,6 +98,7 @@ Master Rules & Operating System: [CHANNEL_MASTER_OPERATING_SYSTEM.md](file:///C:
 | 35 | Fix 'gcc' is not recognized as an internal or external command in Windows 11 | Error Fix / Developer Setup | 16:9 Long (56.5s) + 9:16 Short (47.0s) | PrabhatNeural (English) | ✅ Uploaded |
 | 36 | How to Download and Install MySQL on Windows 11 (2027) | Complete Step-by-Step Guide | 16:9 Long (1m 36s) + 9:16 Short (47.0s) | PrabhatNeural (English) | ✅ Uploaded |
 | 37 | Fix 'mysql' is not recognized as an internal or external command in Windows 11 (2027) | Error Fix / Developer Setup | 16:9 Long (1m 01s) + 9:16 Short (47.0s) | PrabhatNeural (English) | ✅ Uploaded |
+| 38 | How to Download and Install Postman on Windows 11 (2027) | API Testing / Developer Setup | 16:9 Long (1m 21s) + 9:16 Short (47.0s) | PrabhatNeural (English) | ✅ Ready to Upload |
 
 ---
 
