@@ -57,9 +57,11 @@ Every video must have:
    - Since 2026 is ending, **ALWAYS use (2027)** in all Long Video Titles, Descriptions, and Thumbnail prompts. NEVER use 2026.
    - Example: `How to Download and Install Node.js on Windows 11 (2027)`
    - *(Note: In YouTube Shorts banners, NEVER put any year at all, keeping Shorts timeless).*
-2. **Title:** Exact search phrase + Full Version + Environment + (2027).
-   - `How to Download and Install Git v2.56.1 on Windows 11 (2027)`
-   - **Rule:** ALWAYS include the exact full version number (e.g., `v2.56.1`, `9.0.8`, `v11.0.100`) in BOTH the Title and Description.
+2. **Title & Filename Auto-Match Rule (Mandatory):**
+   - **ALWAYS name the final `.mp4` files (Long & Short) directly with the exact YouTube Title** (replacing only Windows-invalid chars `:`, `|`, `/` with `-` or space) so YouTube Studio auto-fills the title on upload. Do NOT waste space giving a separate Title box in chat.
+   - Format: Exact search phrase + Full Version + Environment + (2027).
+   - Example: `How to Download and Install Git v2.56.1 on Windows 11 (2027).mp4`
+   - **Rule:** ALWAYS include the exact full version number (e.g., `v2.56.1`, `9.0.8`, `v11.0.100`) in BOTH the Filename/Title and Description.
    - `Fix '<Exact_Error_Message>' in Windows 11 (2027)`
    - `How to Connect MySQL in Java / NetBeans using JDBC (2027)`
 3. **Spoken Keyword in First 15 Seconds:** The voiceover must say the exact error and topic early so YouTube AI Auto-Captions index it.
@@ -115,7 +117,8 @@ Every video must have:
 
 3. **Voiceover Strict Mandates:**
    - ❌ **NEVER speak channel name ("Coding with Sudhir")** in voiceover.
-   - ❌ **NEVER speak year ("2026", "2027")** in voiceover. (Year belongs in Titles, Descriptions, Thumbnails ONLY).
+   - ❌ **NEVER speak year ("2026", "2027") OR version numbers ("9.7.4", "32", "26.10.0")** in voiceover — it sounds robotic/AI. (Years and exact version numbers belong in Filenames/Titles, Descriptions, Tags, and Thumbnails ONLY).
+   - ✅ **Micro-Segment Voice Pacing:** Split long coding/typing clips into 8-15 second micro-segments so voiceover matches every line of code and pauses/explains right at every red circle highlight without 20-30s silent gaps.
    - Spoken persona: `en-IN-PrabhatNeural` with `volume=2.4` (+7.6 dB audio boost).
 
 4. **Mandatory Climax Hook #1 at 00:00:**

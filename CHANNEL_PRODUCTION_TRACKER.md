@@ -100,10 +100,10 @@ Master Rules & Operating System: [CHANNEL_MASTER_OPERATING_SYSTEM.md](file:///C:
 | 37 | Fix 'mysql' is not recognized as an internal or external command in Windows 11 (2027) | Error Fix / Developer Setup | 16:9 Long (1m 01s) + 9:16 Short (47.0s) | PrabhatNeural (English) | ✅ Uploaded |
 | 38 | How to Download and Install Postman on Windows 11 (2027) | API Testing / Developer Setup | 16:9 Long (1m 21s) + 9:16 Short (47.0s) | PrabhatNeural (English) | ✅ Uploaded |
 | 39 | How to Download and Install Git v2.56.1 on Windows 11 (2027) | Version Control / Developer Setup | 16:9 Long (1m 10s) + 9:16 Short (47.0s) | PrabhatNeural (English) | ✅ Uploaded |
-| 40 | How to Connect MySQL 9.7.4 to Java in NetBeans 32 (2027) | Java JDBC / Database Setup | 16:9 Long (8m 05s) + 9:16 Short (47.0s) | PrabhatNeural (English) | ✅ Ready to Upload |
-| 41 | Fix 'No suitable driver found for JDBC' in Java NetBeans (2027) | Error Fix / Java JDBC | 16:9 Long (40.9s) + 9:16 Short (47.0s) | PrabhatNeural (English) | ✅ Ready to Upload |
-| 42 | Fix 'Access denied for user root@localhost' in Java JDBC (2027) | Error Fix / Java JDBC | 16:9 Long (34.7s) + 9:16 Short (47.0s) | PrabhatNeural (English) | ✅ Ready to Upload |
-| 43 | Fix 'ClassNotFoundException: com.mysql.cj.jdbc.Driver' in NetBeans (2027) | Error Fix / Java JDBC | 16:9 Long (42.9s) + 9:16 Short (47.0s) | PrabhatNeural (English) | ✅ Ready to Upload |
+| 40 | How to Connect MySQL 9.7.4 to Java in NetBeans 32 (2027) | Java JDBC / Database Setup | 16:9 Long (8m 19s) + 9:16 Short (47.0s) | PrabhatNeural (English) | ✅ Uploaded |
+| 41 | Fix 'No suitable driver found for JDBC' in Java NetBeans (2027) | Error Fix / Java JDBC | 16:9 Long (40.9s) + 9:16 Short (47.0s) | PrabhatNeural (English) | ✅ Uploaded |
+| 42 | Fix 'Access denied for user root@localhost' in Java JDBC (2027) | Error Fix / Java JDBC | 16:9 Long (34.7s) + 9:16 Short (47.0s) | PrabhatNeural (English) | ✅ Uploaded |
+| 43 | Fix 'ClassNotFoundException: com.mysql.cj.jdbc.Driver' in NetBeans (2027) | Error Fix / Java JDBC | 16:9 Long (41.1s) + 9:16 Short (47.0s) | PrabhatNeural (English) | ✅ Uploaded |
 
 ---
 
