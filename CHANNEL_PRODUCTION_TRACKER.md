@@ -104,6 +104,7 @@ Master Rules & Operating System: [CHANNEL_MASTER_OPERATING_SYSTEM.md](file:///C:
 | 41 | Fix 'No suitable driver found for JDBC' in Java NetBeans (2027) | Error Fix / Java JDBC | 16:9 Long (40.9s) + 9:16 Short (47.0s) | PrabhatNeural (English) | ✅ Uploaded |
 | 42 | Fix 'Access denied for user root@localhost' in Java JDBC (2027) | Error Fix / Java JDBC | 16:9 Long (34.7s) + 9:16 Short (47.0s) | PrabhatNeural (English) | ✅ Uploaded |
 | 43 | Fix 'ClassNotFoundException: com.mysql.cj.jdbc.Driver' in NetBeans (2027) | Error Fix / Java JDBC | 16:9 Long (41.1s) + 9:16 Short (47.0s) | PrabhatNeural (English) | ✅ Uploaded |
+| 44 | How to Download and Install Oracle Java JDK 27.0.1.1 on Windows 11 (2027) | Java SDK / Developer Setup | 16:9 Long (1m 27s) + 9:16 Short (47.0s) | PrabhatNeural (English) | ✅ Ready to Upload |
 
 ---
 
