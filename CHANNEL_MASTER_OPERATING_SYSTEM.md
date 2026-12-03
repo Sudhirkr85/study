@@ -115,11 +115,14 @@ Every video must have:
    - Every video clip duration must tightly match speech duration (maximum pause 1.5s - 2.5s for natural cursor motion, NEVER 10s - 60s silence!).
    - If user makes an accidental misstep in the raw recording (e.g. accidental linker error in terminal), trim it out and showcase the clean, working execution! Never claim "zero errors" while a red error is on screen.
 
-3. **Voiceover Strict Mandates:**
+3. **Voiceover & Language Rules (Clean Indian / Neutral Global English):**
    - ❌ **NEVER speak channel name ("Coding with Sudhir")** in voiceover.
    - ❌ **NEVER speak year ("2026", "2027") OR version numbers ("9.7.4", "32", "26.10.0")** in voiceover — it sounds robotic/AI. (Years and exact version numbers belong in Filenames/Titles, Descriptions, Tags, and Thumbnails ONLY).
    - ✅ **Micro-Segment Voice Pacing:** Split long coding/typing clips into 8-15 second micro-segments so voiceover matches every line of code and pauses/explains right at every red circle highlight without 20-30s silent gaps.
-   - Spoken persona: `en-IN-PrabhatNeural` with `volume=2.4` (+7.6 dB audio boost).
+   - ✅ **Accent & Clarity:** Prefer clean, simple Indian or neutral global English (not heavy American slang) so viewers in India and worldwide understand every word effortlessly.
+   - **Default Free Unlimited Voice:** `en-IN-PrabhatNeural` with `volume="+140%"` (+7.6 dB boost).
+   - **ElevenLabs (`ELEVENLABS_API_KEY` in `.env`):** Use selectively on key videos where natural voice boosts retention; notify user when a new key is needed.
+   - **Tracking:** All videos are tracked directly in MongoDB `all_exams_db.channel_completed_videos` via `scratch/db_tracker.py` (NO `CHANNEL_PRODUCTION_TRACKER.md`).
 
 4. **Mandatory Climax Hook #1 at 00:00:**
    - Always put a 5s-6s teaser hook at the beginning showing the final working code / successful command output!
